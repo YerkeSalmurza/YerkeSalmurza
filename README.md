@@ -3,9 +3,6 @@
 BI Developer / Engineer with 6+ years of experience in fintech and telecom.  
 I specialize in building BI solutions in Power BI and Tableau, optimizing data marts, and automating reporting.
 
-## 🔭 What I'm currently working on
-- Completing a **Data Engineer** course to expand into data pipelines
-
 ## 🛠️ Tools I use
 ![SQL](https://img.shields.io/badge/SQL-MS%20SQL%20%7C%20PostgreSQL%20%7C%20Oracle-blue)
 ![Power BI](https://img.shields.io/badge/Power%20BI-DAX%20%7C%20Power%20Query-yellow)
